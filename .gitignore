@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.ssr/
+.qr-matrix/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.DS_Store
+*.log
