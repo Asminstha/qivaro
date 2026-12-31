@@ -6,8 +6,8 @@ dist/
 .env
 .env.*
 .dev.vars
+.DS_Store
+*.log
 DEPLOY-GUIDE.md
 DOCUMENTATION.md
 
-.DS_Store
-*.log
